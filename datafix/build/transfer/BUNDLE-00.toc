@@ -1,0 +1,3 @@
+([('transfer',
+   '/Users/chenhao/code/finpoint/python_demo/datafix/dist/transfer',
+   'EXECUTABLE')],)
